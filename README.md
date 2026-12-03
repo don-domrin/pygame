@@ -17,3 +17,9 @@
 ## Контакт
 
 [cyberianin](https://github.com/cyberianin)
+
+## English
+
+This repository contains two classroom Python games, Arena and Gold Rush, in three iterations. Despite the repository name, the current scripts run in a terminal and do not require Pygame. Iteration 03 needs Python 3.10 or later. The table above lists the entry points for all iterations.
+
+For iteration 03, run `python main.py` from `auditorium_03` or `selfstudy_03` so each game writes its own `records.json`. In Arena, use `w/a/s/d` to move, `f` to shoot, and `q` to quit. In Gold Rush, use `w/a/s/d` to move, a command like `d4` to repeat a move, a number to wait, and `q` to quit.
